@@ -1,0 +1,32 @@
+
+
+## 1. NOTICE PERIOD IN THE LEASE
+
+- The lease specifies a notice period of **THREE (3) MONTHS** under Article 6.1.
+
+## 2. REDUCED NOTICE PERIOD
+
+- **Possible:** YES.
+- **Reason(s):** The apartment is located in Light City, Ursa Minor Beta, which is classified as a high-demand rental area.
+- **Article(s) of the Housing Code:** Article L-213(1).
+- **Condition:** The tenant must state the reason in the notice letter and provide supporting evidence when sending it.
+
+## 3. EARLIEST DEPARTURE
+
+- **Letter sent:** 20 August 7412.
+- **Estimated receipt by the landlord:** Depends on postal delivery time.
+- **Earliest possible departure:** One month after the landlord receives the notice.
+- **Compatible with the move in 5 weeks:** YES, provided the landlord receives the letter within one week.
+- **Explanation:** According to Article L-214, the notice period starts on the date the landlord receives the letter, not the date it is sent. Under Article L-215, the tenant only has to pay rent and charges until the end of the notice period, unless a new tenant occupies the apartment earlier with the landlord's agreement.
+
+## 4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says                                                                | Housing Code article that forbids it |
+| ---------------------- | --------------------------------------------------------------------------- | ------------------------------------ |
+| Article 4.1            | Requires the tenant to pay rent exclusively by direct debit.                | Article L-220(a)                     |
+| Article 7.3            | Requires the tenant to take out insurance exclusively with VOGON INSURANCE. | Article L-220(d)                     |
+| Article 7.5            | Completely prohibits keeping pets in the apartment.                         | Article L-220(c)                     |
+
+**Legal consequence:** Under Article L-220, these clauses are deemed unwritten and have no legal effect. The rest of the tenancy agreement remains valid.
+
+**ملاحظة:** إذا تم استلام الإشعار بنفس يوم إرساله (20 أغسطس 7412)، تنتهي فترة الإشعار في **20 سبتمبر 7412**، ويكون موعد الانتقال بعد خمسة أسابيع هو **24 سبتمبر 7412**.
